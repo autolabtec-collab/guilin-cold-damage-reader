@@ -1,6 +1,6 @@
 # 《桂林古本伤寒杂病论》双语共读
 
-全书 105 页，含中文原文、英文译文和可点击的中英注释。
+全书 104 页，含中文原文、英文译文和可点击的中英注释。
 
 下载 ZIP 后解压，在浏览器打开 **original.html**，从右上角「目录」选择篇章；点 **English** 切换语言。这个包供离线读书和校订。古籍医方属于历史文献内容。
 
@@ -10,13 +10,19 @@
 
 [Open the online reader](https://farmanne.com/reading/book/original.html) to tap a sentence and hear it read aloud with synchronized highlighting. This repository still includes the offline text edition.
 
-### 2026-12-15 朗读校订 · Narration review
+### v1.2 全书朗读初校 · First full narration review
 
-[从阳明病第三页复听](https://farmanne.com/reading/book/chapters.html?v=bulk-1215#chapter-18-page-3) · [下载朗读源码和高亮时间表](online-narration-source.zip)
+《桂林古本伤寒杂病论》全书 31 章、104 页的中文原文朗读已完成第一轮逐页复听。修订了多音字读音、药名和方名的断句，校正部分文字、注释和逐句高亮。欢迎在 Issues 提供章节、页码和原句，帮助继续校订。
 
-本次更新了 89 页中文原文朗读和 63 页高亮时间表。第 18 章第 3 页至书末已完成批量初校，仍在复听。发现读音、停顿或高亮问题，请在 Issues 注明章、页和原句。音频在网站播放，下载包不含音频。
+The first listening review of the Mandarin original is complete across all 31 chapters and 104 pages. This edition corrects pronunciations and phrasing, including herb and formula names, and revises selected text, notes and sentence timings. Please include the chapter, page and quotation when reporting issues.
 
-This update revises 89 Mandarin tracks and 63 timing files. Chapter 18, page 3 through the end has had a first pass. Please report the chapter, page and phrase for any pronunciation, pacing or highlighting issues. Audio is streamed on the website and is excluded from the source archive.
+[在线阅读和听书 · Read and listen](https://farmanne.com/reading/book/original.html)
+
+离线阅读请解压源码包并打开 original.html。朗读源码包包含播放器和时间表，音频仅在网站提供。古籍内容供文献学习。
+
+For offline reading, extract the repository archive and open original.html. The narration archive includes the player and timing files. Recordings are available on the website only.
+
+[下载朗读源码和高亮时间表](online-narration-source.zip)
 
 ## 参与校订
 
